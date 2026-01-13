@@ -1,0 +1,164 @@
+:root {
+  --bg: #f4f6f8;
+  --text: #222;
+  --card: #ffffff;
+  --accent: #000;
+}
+
+body.dark {
+  --bg: #121212;
+  --text: #f1f1f1;
+  --card: #1e1e1e;
+  --accent: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.hero {
+  background: var(--accent);
+  color: var(--bg);
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.headline {
+  font-size: 18px;
+  margin: 8px 0;
+}
+
+.contact {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 10px 18px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  background: #ddd;
+  padding: 10px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  background: var(--card);
+  padding: 40px;
+}
+
+section {
+  margin-bottom: 30px;
+}
+
+h2 {
+  border-bottom: 2px solid var(--accent);
+  margin-bottom: 10px;
+  padding-bottom: 5px;
+}
+
+article h3 {
+  margin-top: 10px;
+}
+
+article span {
+  font-size: 13px;
+  color: gray;
+}
+
+ul {
+  margin-left: 20px;
+  margin-top: 8px;
+}
+
+.skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 8px;
+}
+
+.skills li {
+  list-style: none;
+  background: #eee;
+  padding: 8px;
+}
+
+.filter button {
+  margin-right: 5px;
+  padding: 6px 10px;
+}
+
+/* General Styles already exist, add for Work Process */
+
+#work-process {
+  margin-bottom: 30px;
+}
+
+#work-process p {
+  background: #eef2f5; /* light gray background for emphasis */
+  padding: 15px;
+  border-left: 4px solid var(--accent); /* accent color line */
+  font-size: 15px;
+  line-height: 1.5;
+  border-radius: 4px;
+}
+
+form {
+  max-width: 400px;
+  display: grid;
+  gap: 10px;
+}
+
+form input,
+form textarea {
+  padding: 8px;
+}
+
+footer {
+  text-align: center;
+  background: var(--accent);
+  color: var(--bg);
+  padding: 20px;
+  font-size: 14px;
+}
+
+/* Print */
+@media print {
+  .buttons,
+  .nav {
+    display: none;
+  }
+  body {
+    background: #fff;
+  }
+}
